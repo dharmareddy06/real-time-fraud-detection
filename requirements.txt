@@ -1,0 +1,11 @@
+pandas
+scikit-learn
+xgboost
+kafka-python
+pyspark
+streamlit
+joblib
+fastapi
+uvicorn
+shap
+pymongo
